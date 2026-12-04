@@ -331,7 +331,7 @@ h1{font-size:3.4rem}.hero-lead{font-size:1.05rem}.hero-ctas .btn,.cbtns .btn{wid
 <footer>
   <a href="/"><img src="/img/logo-white-sm.png" alt="The Perfect Igloo"></a>
   <div style="display:flex;gap:1.3rem"><a href="/" data-sk="Hlavná stránka" data-en="Main page">Hlavná stránka</a><a href="#kontakt" data-sk="Kontakt" data-en="Contact">Kontakt</a></div>
-  <div class="fc">© <span class="yr">2026</span> The Perfect Igloo · <span data-sk="Stránka používa Vercel Analytics na anonymné meranie návštevnosti, bez cookies a bez osobných údajov." data-en="This site uses Vercel Analytics for anonymous traffic measurement, with no cookies and no personal data.">Stránka používa Vercel Analytics na anonymné meranie návštevnosti, bez cookies a bez osobných údajov.</span></div>
+  <div class="fc">© <span class="cyr">2026</span> The Perfect Igloo · <span data-sk="Stránka používa Vercel Analytics na anonymné meranie návštevnosti, bez cookies a bez osobných údajov." data-en="This site uses Vercel Analytics for anonymous traffic measurement, with no cookies and no personal data.">Stránka používa Vercel Analytics na anonymné meranie návštevnosti, bez cookies a bez osobných údajov.</span></div>
 </footer>
 
 <div id="vlightbox" onclick="if(event.target===this)closeVLB()"><span class="lbc" onclick="closeVLB()">✕</span><div class="vlb-frame"><iframe id="vlb-frame" src="" allow="autoplay;encrypted-media" allowfullscreen></iframe></div></div>
@@ -368,7 +368,7 @@ function playMain(){playYT(MAIN_VIDEO.id,MAIN_VIDEO.vertical)}
 function closeVLB(){document.getElementById('vlb-frame').src='';document.getElementById('vlightbox').classList.remove('open');document.body.style.overflow=''}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVLB()});
 
-document.querySelectorAll('.yr').forEach(el=>el.textContent=new Date().getFullYear());
+document.querySelectorAll('.cyr').forEach(el=>el.textContent=new Date().getFullYear());
 </script>
 <!-- Vercel Web Analytics (privacy-preserving, cookieless) -->
 <script defer src="/_vercel/insights/script.js"></script>
