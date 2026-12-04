@@ -124,6 +124,19 @@ h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.6rem,6vw,4.4rem);line-h
 .dl .ico{font-size:1.4rem}
 .dl-note{margin-top:1.2rem;font-weight:300;opacity:.7}
 
+/* BIO */
+.bio{margin-top:2.5rem;max-width:860px;display:grid;gap:1rem}
+.bio-title{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:.04em}
+.bio-card{padding:1.4rem 1.6rem;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.07)}
+.bio-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
+.bio-head h3{font-family:'Outfit',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.bio-copy{flex-shrink:0;background:0 0;color:var(--white);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:.45rem 1.1rem;font-family:'Outfit',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.06em;cursor:pointer;transition:.3s}
+.bio-copy:hover{border-color:var(--red);background:rgba(232,65,46,.12)}
+.bio-copy.done{border-color:var(--red);background:var(--red)}
+.bio-text p{font-weight:300;font-size:1rem;line-height:1.7;opacity:.88}
+.bio-text p+p{margin-top:.8rem}
+html[lang="sk"] .l-en,html[lang="en"] .l-sk{display:none}
+
 /* CONTACT */
 #kontakt{background:linear-gradient(135deg,#140606,#0a0a0a 55%,#06080c);position:relative}
 #kontakt::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
@@ -173,6 +186,7 @@ h1{font-size:3.4rem}.hero-lead{font-size:1.05rem}.hero-ctas .btn,.cbtns .btn{wid
   h2{font-size:18pt;margin-bottom:3mm}
   section{padding:4mm 0;background:none!important;break-inside:avoid}
   #video{display:none}
+  .bio{display:none}
   .hero-free,.notes p.fee,.qt{background:none;border-color:#c0301f}
   .card,.dl a{background:none;border:1px solid #ccc}
   .card p,.notes p,.sx,.awards,.played li,.chint{opacity:1}
@@ -267,7 +281,7 @@ h1{font-size:3.4rem}.hero-lead{font-size:1.05rem}.hero-ctas .btn,.cbtns .btn{wid
   <h2 data-sk="Čo o nás hovoria" data-en="What they say">Čo o nás hovoria</h2>
   <div class="qt">
     <p>„Oproti nahrávkam sú naživo obohatení o dychovú sekciu, čo pôsobí veľmi osviežujúco. Hrajú zmes energických aj melodických pesničiek. Po hudobnej aj organizačnej stránke odporúčam na festivaly a do klubov."</p>
-    <cite>— Lucia Šimo, organizačný team Staromestských slávností Žilina</cite>
+    <cite>Lucia Šimo, organizačný team Staromestských slávností Žilina</cite>
   </div>
   <div class="played">
     <div>
@@ -312,6 +326,24 @@ h1{font-size:3.4rem}.hero-lead{font-size:1.05rem}.hero-ctas .btn,.cbtns .btn{wid
     <a href="https://drive.google.com/drive/folders/1udiEVM32NjYNGwwd0cidkbJ79CZSdgz2" target="_blank" rel="noopener"><span class="ico">📷</span><span><span data-sk="Fotky vo vysokom rozlíšení" data-en="High resolution photos">Fotky vo vysokom rozlíšení</span><small>Google Drive</small></span></a>
     <a href="/img/logo-white.png" download="The_Perfect_Igloo_logo_biele.png"><span class="ico">⬇</span><span><span data-sk="Logo, biele" data-en="Logo, white">Logo, biele</span><small>PNG</small></span></a>
     <a href="/img/TPIblack.png" download="The_Perfect_Igloo_logo_cierne.png"><span class="ico">⬇</span><span><span data-sk="Logo, čierne" data-en="Logo, black">Logo, čierne</span><small>PNG</small></span></a>
+  </div>
+  <div class="bio" id="bio">
+    <h3 class="bio-title" data-sk="Bio do programu" data-en="Bio for your programme">Bio do programu</h3>
+    <div class="bio-card">
+      <div class="bio-head"><h3><span class="l-sk">Krátke (do 50 slov)</span><span class="l-en">Short (up to 50 words)</span></h3><button type="button" class="bio-copy" onclick="copyBio(this)" data-sk="Kopírovať" data-en="Copy">Kopírovať</button></div>
+      <div class="bio-text l-sk"><p>The Perfect Igloo je funk-rocková kapela s dychmi zo Žiliny. Osem ľudí na pódiu hrá vlastné pesničky po slovensky, ktoré roztancujú publikum. Finalisti českej súťaže Šance SAI 2025 a víťazi súťaže Hľadáme nové talenty 2025 majú za sebou festivaly na Slovensku aj v Česku.</p></div>
+      <div class="bio-text l-en"><p>The Perfect Igloo is a funk rock band with a horn section from Žilina, Slovakia. Eight musicians on stage play original songs in Slovak that get the crowd dancing. Finalists of Šance SAI 2025 and winners of Hľadáme nové talenty 2025, they have played festivals in Slovakia and Czechia.</p></div>
+    </div>
+    <div class="bio-card">
+      <div class="bio-head"><h3><span class="l-sk">Stredné (približne 100 slov)</span><span class="l-en">Medium (about 100 words)</span></h3><button type="button" class="bio-copy" onclick="copyBio(this)" data-sk="Kopírovať" data-en="Copy">Kopírovať</button></div>
+      <div class="bio-text l-sk"><p>The Perfect Igloo je funk-rocková kapela s dychmi zo Žiliny. Od roku 2021 hrá výlučne vlastné pesničky po slovensky a od roku 2024 k nej patrí dychová sekcia, takže na pódiu stojí osem hudobníkov. Koncerty stavia na gradácii: od rockového grooveu cez tichšie pasáže až po tanečný funky záver.</p><p>V roku 2025 sa kapela dostala do finále českej súťaže Šance SAI a odohrala šesť koncertov na českých festivaloch vrátane Vysočina Festu, Orlickej brány a Silverfestu. V tom istom roku vyhrala súťaž Hľadáme nové talenty vo Vysokých Tatrách. Za klip Paralelné svety získala ocenenie Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).</p></div>
+      <div class="bio-text l-en"><p>The Perfect Igloo is a funk rock band with a horn section from Žilina, Slovakia. Since 2021 the band has played only original songs, sung in Slovak. A horn section joined in 2024, which makes eight musicians on stage. Their sets build from rock groove through quieter passages to a danceable funk finale.</p><p>In 2025 the band reached the final of the Czech competition Šance SAI and played six shows at Czech festivals, including Vysočina Fest, Orlická brána and Silverfest. The same year they won the Slovak contest Hľadáme nové talenty in the High Tatras. Their video Paralelné svety won at the Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).</p></div>
+    </div>
+    <div class="bio-card">
+      <div class="bio-head"><h3><span class="l-sk">Dlhé (približne 200 slov)</span><span class="l-en">Long (about 200 words)</span></h3><button type="button" class="bio-copy" onclick="copyBio(this)" data-sk="Kopírovať" data-en="Copy">Kopírovať</button></div>
+      <div class="bio-text l-sk"><p>The Perfect Igloo je funk-rocková kapela s dychmi zo Žiliny. Osem ľudí na pódiu hrá vlastné pesničky po slovensky, ktoré roztancujú publikum.</p><p>Kapela vznikla v roku 2021 a hrá výlučne autorskú hudbu. Texty píše prevažne spevák a gitarista Mio, na hudbe sa podieľajú všetci členovia. Od roku 2024 ku kapele patrí dychová sekcia a na pódiu stojí osem hudobníkov. Koncerty stavia na gradácii: od rockového grooveu cez tichšie pasáže až po tanečný funky záver.</p><p>V roku 2025 sa kapela dostala medzi desať finalistov českej súťaže Šance SAI a v lete odohrala šesť koncertov na českých festivaloch: Vysočina Fest, Orlická brána, Silverfest, Okolo Třeboně a Malá Paříž v Tepliciach a Děčíne. O rok neskôr zasadla v Šanci SAI do poroty. V roku 2025 tiež vyhrala súťaž Hľadáme nové talenty vo Vysokých Tatrách, kde v porote sedeli Peter Lipa, Katarína Knechtová a Martin Harich, a bola finalistom Košického zlatého pokladu.</p><p>Na Slovensku hrala na Staromestských slávnostiach v Žiline, na hlavnom pódiu festivalu Skaly, na festivaloch Orava Alternative, Rock Lietava a Maringota Fest a naživo v Slovenskom rozhlase. Za klip Paralelné svety získala ocenenie Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).</p></div>
+      <div class="bio-text l-en"><p>The Perfect Igloo is a funk rock band with a horn section from Žilina, Slovakia. Eight musicians on stage play original songs in Slovak that get the crowd dancing.</p><p>Formed in 2021, the band plays only original material. Most lyrics are written by singer and guitarist Mio, while the music is a group effort. A horn section joined in 2024, which makes eight musicians on stage. Their sets build from rock groove through quieter passages to a danceable funk finale.</p><p>In 2025 the band was one of ten finalists of the Czech competition Šance SAI and spent the summer playing six shows at Czech festivals: Vysočina Fest, Orlická brána, Silverfest, Okolo Třeboně and Malá Paříž in Teplice and Děčín. A year later they sat on the Šance SAI jury. Also in 2025 they won the Slovak contest Hľadáme nové talenty in the High Tatras, judged by Peter Lipa, Katarína Knechtová and Martin Harich, and reached the final of Košický zlatý poklad.</p><p>In Slovakia they have played Staromestské slávnosti in Žilina, the main stage of Festival Skaly, the festivals Orava Alternative, Rock Lietava and Maringota Fest, and live on Slovak Radio. Their video Paralelné svety won at the Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).</p></div>
+    </div>
   </div>
 </section>
 
@@ -367,6 +399,15 @@ function playYT(id,vertical){
 function playMain(){playYT(MAIN_VIDEO.id,MAIN_VIDEO.vertical)}
 function closeVLB(){document.getElementById('vlb-frame').src='';document.getElementById('vlightbox').classList.remove('open');document.body.style.overflow=''}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVLB()});
+
+function copyBio(btn){
+  const card=btn.closest('.bio-card');
+  const el=[...card.querySelectorAll('.bio-text')].find(e=>e.offsetParent!==null)||card.querySelector('.bio-text');
+  const txt=[...el.querySelectorAll('p')].map(p=>p.textContent.trim()).join('\n\n');
+  const ok=()=>{btn.classList.add('done');btn.textContent=lang==='en'?'Copied ✓':'Skopírované ✓';setTimeout(()=>{btn.classList.remove('done');btn.textContent=btn.getAttribute('data-'+lang);},2000);};
+  const fallback=()=>{const t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');ok();}catch(e){}t.remove();};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(ok,fallback);}else{fallback();}
+}
 
 document.querySelectorAll('.cyr').forEach(el=>el.textContent=new Date().getFullYear());
 </script>
