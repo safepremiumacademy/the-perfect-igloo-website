@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Perfect Igloo — Melodický rock s nádychom funky</title>
+<title>The Perfect Igloo | Funk-rock s dychmi zo Žiliny</title>
 <link rel="icon" href="/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <meta name="theme-color" content="#0a0a0a">
-<meta name="description" content="The Perfect Igloo - kapela zo Žiliny. Melodický rock, funky energia, autorská hudba. Víťaz Europe Music Video Awards v kategórii Best Rock Music Video (Sezóna 18, 2025).">
+<meta name="description" content="Funk-rock s dychmi zo Žiliny. Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré vás roztancujú. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).">
 <link rel="canonical" href="https://theperfectigloo.com/">
 <!-- Open Graph (Facebook, WhatsApp, LinkedIn, iMessage, Discord, Slack) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Perfect Igloo">
-<meta property="og:title" content="The Perfect Igloo — Melodický rock s nádychom funky">
-<meta property="og:description" content="Kapela zo Žiliny. Melodický rock, funky energia, autorská hudba. Víťaz Europe Music Video Awards v kategórii Best Rock Music Video (Sezóna 18, 2025).">
+<meta property="og:title" content="The Perfect Igloo | Funk-rock s dychmi zo Žiliny">
+<meta property="og:description" content="Funk-rock s dychmi zo Žiliny. Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré vás roztancujú. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).">
 <meta property="og:url" content="https://theperfectigloo.com/">
 <meta property="og:image" content="https://theperfectigloo.com/img/og-preview.jpg">
 <meta property="og:image:secure_url" content="https://theperfectigloo.com/img/og-preview.jpg">
@@ -27,8 +27,8 @@
 <meta property="og:locale:alternate" content="en_US">
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Perfect Igloo — Melodický rock s nádychom funky">
-<meta name="twitter:description" content="Kapela zo Žiliny. Melodický rock, funky energia, autorská hudba. Víťaz Europe Music Video Awards v kategórii Best Rock Music Video (Sezóna 18, 2025).">
+<meta name="twitter:title" content="The Perfect Igloo | Funk-rock s dychmi zo Žiliny">
+<meta name="twitter:description" content="Funk-rock s dychmi zo Žiliny. Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré vás roztancujú. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).">
 <meta name="twitter:image" content="https://theperfectigloo.com/img/og-preview.jpg">
 <meta name="twitter:image:alt" content="The Perfect Igloo na pódiu — Staromestské slávnosti, Žilina">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,6 +89,25 @@ nav.scrolled .nav-logo img{height:54px}
 .scroll-hint{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);z-index:2;opacity:.4;animation:bob 2.5s infinite}
 @keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
 
+/* AKTUALNE */
+.now{padding:2.5rem 5vw 3rem 8vw;background:#0d0d0d;border-bottom:1px solid rgba(255,255,255,.05)}
+.now .sl{margin-bottom:1.2rem}
+.now-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:1150px}
+.now-card{display:flex;gap:1.3rem;align-items:center;padding:1.3rem;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);transition:.3s}
+a.now-card:hover{border-color:rgba(232,65,46,.35)}
+.now-date{flex:0 0 112px;height:112px;border-radius:10px;background:rgba(232,65,46,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif}
+.now-date .d{font-size:3.4rem;line-height:.9;color:var(--red)}
+.now-date .m{font-size:1rem;letter-spacing:.08em;opacity:.7}
+.now-cover{flex:0 0 112px;width:112px;height:112px;border-radius:10px;object-fit:cover}
+.now-lbl{font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:.25rem}
+.now-body h3{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;line-height:1;margin-bottom:.35rem}
+.now-body p{font-size:.95rem;opacity:.7;font-weight:300;line-height:1.5}
+.now-body .stag{display:inline-block;margin-top:.6rem}
+.now-small{font-size:.82rem!important;opacity:.5!important;margin-top:.3rem}
+.now-btn{margin-top:.7rem;padding:.6rem 1.3rem;font-size:.8rem}
+@media(max-width:900px){.now{padding:2rem 1.5rem}.now-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.now-card{gap:1rem;padding:1rem}.now-date,.now-cover{flex-basis:84px;width:84px;height:84px}.now-date .d{font-size:2.6rem}.now-body h3{font-size:1.6rem}}
+
 /* MARQUEE */
 .marquee{overflow:hidden;padding:1.1rem 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
 .marquee-inner{display:flex;white-space:nowrap;animation:mq 35s linear infinite}
@@ -140,6 +159,11 @@ section{padding:4.5rem 5vw 4.5rem 8vw}
 .yt-link:hover{opacity:.8}
 #live{background:#070707}
 .lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem;margin-top:3rem}
+
+/* SPOTIFY */
+.sp-wrap{max-width:800px;margin:2.5rem auto 0}
+.sp-wrap iframe{border-radius:12px;display:block;border:0}
+.sp-cta{text-align:center;margin-top:1.2rem}
 
 /* AUDIO PLAYER */
 #listen{background:linear-gradient(180deg,#060610,var(--black))}
@@ -226,6 +250,12 @@ section{padding:4.5rem 5vw 4.5rem 8vw}
 #vlightbox iframe{width:100%;height:100%;border:0;display:block}
 #vlightbox .lbc{position:absolute;top:1.5rem;right:2rem;font-size:2rem;color:#fff;cursor:pointer;opacity:.6;transition:.3s;z-index:2}
 #vlightbox .lbc:hover{opacity:1}
+#vlightbox.vert .vlb-frame{width:auto;height:min(88vh,calc(92vw * 16 / 9));aspect-ratio:9/16;max-width:92vw}
+.vc-short{display:flex;justify-content:center}
+.vc-short .sbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.4);transform:scale(1.2)}
+.vc-short .sfg{position:relative;height:100%;width:auto;aspect-ratio:9/16;object-fit:cover}
+.vc-short:hover .sbg{filter:blur(18px) brightness(.3);transform:scale(1.2)}
+.vc-short:hover .sfg{transform:none;filter:brightness(.7)}
 #paralelne-svety{scroll-margin-top:120px}
 
 /* SHOWS */
@@ -242,6 +272,8 @@ section{padding:4.5rem 5vw 4.5rem 8vw}
 .pt{margin-top:1.5rem;cursor:pointer;font-size:.82rem;opacity:.4;transition:.3s}
 .pt:hover{opacity:.7}
 .pw{display:none}.pw.v{display:block}
+.shl-note{margin-top:1.4rem;font-size:1.05rem;font-weight:300;opacity:.8}
+.shl-note a{color:var(--red);font-weight:500;border-bottom:1px solid rgba(232,65,46,.4)}
 
 /* PROMOTERS */
 #promoters{background:linear-gradient(135deg,#0c0404,#0a0a0a 50%,#04080c);position:relative}
@@ -367,7 +399,7 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
     <a href="#gallery" data-sk="Galéria" data-en="Gallery">Galéria</a>
     <a href="#shows" data-sk="Koncerty" data-en="Shows">Koncerty</a>
     <a href="#press" data-sk="Médiá" data-en="Press">Médiá</a>
-    <a href="#promoters" data-sk="Pre promotérov" data-en="For Promoters">Pre promotérov</a>
+    <a href="/booking" data-sk="Pre promotérov" data-en="For Promoters">Pre promotérov</a>
     <a href="#connect" data-sk="Kontakt" data-en="Contact">Kontakt</a>
     <button class="lang-btn" onclick="toggleLang()">EN</button>
   </div>
@@ -379,15 +411,41 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div class="hero-bg"><img src="img/hero-live.jpg" alt="Live"></div>
   <div class="hero-over"></div>
   <div class="hero-content">
-    <div class="hero-ey" data-sk="Melodický rock s nádychom funky" data-en="Melodic rock with a twist of funk">Melodický rock s nádychom funky</div>
+    <div class="hero-ey" data-sk="Funk-rock s dychmi zo Žiliny" data-en="Funk rock with horns from Žilina">Funk-rock s dychmi zo Žiliny</div>
     <h1>THE PERFECT<br><span class="accent">IGLOO</span></h1>
-    <p class="hero-sub" data-sk="Melodický rock s nádychom funky a nespútanou koncertnou energiou. Víťaz Europe Music Video Awards v kategórii Best Rock Music Video (Sezóna 18, 2025). Žilina, Slovensko." data-en="Melodic rock with a twist of funk and unfiltered stage energy. Europe Music Video Awards Winner — Best Rock Music Video (Season 18, 2025). Žilina, Slovakia.">Melodický rock s nádychom funky a nespútanou koncertnou energiou. Víťaz Europe Music Video Awards v kategórii Best Rock Music Video (Sezóna 18, 2025). Žilina, Slovensko.</p>
+    <p class="hero-sub" data-sk="Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré vás roztancujú. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025)." data-en="Eight musicians on stage and original songs in Slovak that get you dancing. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).">Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré vás roztancujú. Europe Music Video Awards: Best Rock Music Video (Season 18, 2025).</p>
     <div class="hero-ctas">
       <a href="#" onclick="event.preventDefault();playYT('DNxBh3YPfcE')" class="btn btn-red" data-sk="▶ Pozri si ocenený klip" data-en="▶ Award-Winning Video">▶ Pozri si ocenený klip</a>
-      <a href="#promoters" class="btn btn-ghost">Booking</a>
+      <a href="/booking" class="btn btn-ghost">Booking</a>
     </div>
   </div>
   <div class="scroll-hint"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg></div>
+</section>
+
+<!-- AKTUALNE: najblizsi koncert a novy singel -->
+<section id="aktualne" class="now">
+  <div class="sl" data-sk="Aktuálne" data-en="Now">AKTUÁLNE</div>
+  <div class="now-grid">
+    <a class="now-card" id="nowGig" href="https://www.facebook.com/events/980437558120603/" target="_blank" rel="noopener">
+      <div class="now-date"><span class="d">16</span><span class="m" data-sk="JAN 2027" data-en="JAN 2027">JAN 2027</span></div>
+      <div class="now-body">
+        <div class="now-lbl" data-sk="Najbližší koncert" data-en="Next show">Najbližší koncert</div>
+        <h3>Zimné Igloo &amp; Knut vol. 5</h3>
+        <p data-sk="Smer klub 77, Žilina · sobota 19:00<br>s Knut Knotgursen a Few Flowers (CZ)" data-en="Smer klub 77, Žilina · Saturday 7 pm<br>with Knut Knotgursen and Few Flowers (CZ)">Smer klub 77, Žilina · sobota 19:00<br>s Knut Knotgursen a Few Flowers (CZ)</p>
+        <span class="stag up" data-sk="Benefičný koncert · vstupné dobrovoľné" data-en="Charity concert · pay what you want">Benefičný koncert · vstupné dobrovoľné</span>
+      </div>
+    </a>
+    <div class="now-card">
+      <img class="now-cover" src="img/jednou_rukou_hore.jpg" alt="Obal singla Jednou rukou hore" loading="lazy">
+      <div class="now-body">
+        <div class="now-lbl" data-sk="Nový singel" data-en="New single">Nový singel</div>
+        <h3>Jednou rukou hore</h3>
+        <p id="relMain" data-sk="Vychádza 18. 12." data-en="Out on 18 December">Vychádza 18. 12.</p>
+        <p id="relRemix" class="now-small" data-sk="Jednou rukou hore (Philip Klyde Remix) vychádza 22. 12." data-en="Jednou rukou hore (Philip Klyde Remix) is out on 22 December">Jednou rukou hore (Philip Klyde Remix) vychádza 22. 12.</p>
+        <a id="relBtn" class="btn btn-red now-btn" href="https://open.spotify.com/artist/2zazhgD9V4NAa87YnTBgIo" target="_blank" rel="noopener" style="display:none" data-sk="Počúvaj na Spotify" data-en="Listen on Spotify">Počúvaj na Spotify</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- PROMO VIDEO - Discovery section -->
@@ -412,7 +470,7 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
 <!-- ABOUT -->
 <section id="about">
   <div class="sl rv" data-sk="O nás" data-en="About Us">O NÁS</div>
-  <div class="st rv" data-sk="Rock, funk a<br>nespútaná energia" data-en="Rock, funk Rock, funk &amp;<br>raw energyamp;<br>unfiltered energy">Rock, funk a<br>nespútaná energia</div>
+  <div class="st rv" data-sk="Rock, funk a<br>nespútaná energia" data-en="Rock, funk &amp;<br>unfiltered energy">Rock, funk a<br>nespútaná energia</div>
   <div class="aw">
     <div class="rv">
       <p class="sx" data-sk="Sme kapela zo Žiliny, ktorá od roku 2021 tvorí výlučne autorskú hudbu — melodický rock s nádychom funky a nespútanou koncertnou energiou. Chytľavé motívy, výrazný spev a pestré rytmy prepájame v skladbách, ktoré vznikajú spoločne. Texty píše prevažne frontman Mio, na hudobnej stránke sa podieľame všetci — vďaka tomu má každá skladba vlastný charakter, ale spoločný zvuk kapely." data-en="We are a band from Žilina creating exclusively original music since 2021 — melodic rock infused with funky groove and unfiltered concert energy. Catchy hooks, expressive vocals, and diverse rhythms woven through songs we write together. Frontman Mio handles most of the lyrics, while music is a collective effort — each song has its own character, but a shared band sound.">Sme kapela zo Žiliny, ktorá od roku 2021 tvorí výlučne autorskú hudbu — melodický rock s nádychom funky a nespútanou koncertnou energiou. Chytľavé motívy, výrazný spev a pestré rytmy prepájame v skladbách, ktoré vznikajú spoločne. Texty píše prevažne frontman Mio, na hudobnej stránke sa podieľame všetci — vďaka tomu má každá skladba vlastný charakter, ale spoločný zvuk kapely.</p>
@@ -440,10 +498,10 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div class="st rv" data-sk="Ocenenia &amp; míľniky" data-en="Awards &amp; Milestones">Ocenenia &amp; míľniky</div>
   <div class="ag">
     <div class="ac rv"><div class="yr">2025</div><div class="ic">🏆</div><h3 data-sk="Víťaz Europe Music Video Awards" data-en="Europe Music Video Awards Winner">Víťaz Europe Music Video Awards</h3><p data-sk="Best Rock Music Video, Sezóna 18 — za klip Paralelné svety. Jediný slovenský zástupca medzi víťazmi tohto kola." data-en="Best Rock Music Video, Season 18 — for the music video Paralelné svety. The only Slovak winner in this round.">Best Rock Music Video, Sezóna 18 — za klip Paralelné svety. Jediný slovenský zástupca medzi víťazmi tohto kola.</p></div>
-    <div class="ac rv rv-d1"><div class="yr">2025</div><div class="ic">🎸</div><h3 data-sk="Finalista Šance SAI" data-en="Šance SAI Finalist">Finalista Šance SAI</h3><p data-sk="Top 10 z 285 kapiel. Porota na čele s Davidom Kollerom ponúkla 6 festivalov v ČR." data-en="Top 10 of 285 bands. Jury led by David Koller offered 6 Czech festivals.">Top 10 z 285 kapiel. Porota na čele s Davidom Kollerom ponúkla 6 festivalov v ČR.</p></div>
+    <div class="ac rv rv-d1"><div class="yr">2025</div><div class="ic">🎸</div><h3 data-sk="Finalista Šance SAI" data-en="Šance SAI Finalist">Finalista Šance SAI</h3><p data-sk="Top 10, porota na čele s Davidom Kollerom. V lete 2025 sme potom odohrali šesť koncertov na českých festivaloch: Vysočina Fest, Okolo Třeboně, Orlická brána, Malá Paříž Teplice a Děčín, Silverfest." data-en="Top 10, jury led by David Koller. In summer 2025 we went on to play six concerts at Czech festivals: Vysočina Fest, Okolo Třeboně, Orlická brána, Malá Paříž Teplice and Děčín, Silverfest.">Top 10, porota na čele s Davidom Kollerom. V lete 2025 sme potom odohrali šesť koncertov na českých festivaloch: Vysočina Fest, Okolo Třeboně, Orlická brána, Malá Paříž Teplice a Děčín, Silverfest.</p></div>
     <div class="ac rv rv-d2"><div class="yr">2025</div><div class="ic">⭐</div><h3 data-sk="Víťaz Hľadáme nové talenty" data-en="New Talents Winner">Víťaz Hľadáme nové talenty</h3><p data-sk="Celkové víťazstvo so skladbou Vyhasnutá hviezda. Porota: Peter Lipa, Katarína Knechtová, Martin Harich." data-en="Overall winner with 'Vyhasnutá hviezda'. Jury: Peter Lipa, Katarína Knechtová, Martin Harich.">Celkové víťazstvo so skladbou Vyhasnutá hviezda. Porota: Peter Lipa, Katarína Knechtová, Martin Harich.</p></div>
     <div class="ac rv"><div class="yr">2025</div><div class="ic">🎤</div><h3 data-sk="Finalista Košického zlatého pokladu" data-en="Košický zlatý poklad Finalist">Finalista Košického zlatého pokladu</h3><p data-sk="2. miesto v diváckom hlasovaní. Priamy prenos na Rádiu Slovensko." data-en="2nd in audience vote. Live broadcast on Radio Slovakia.">2. miesto v diváckom hlasovaní. Priamy prenos na Rádiu Slovensko.</p></div>
-    <div class="ac rv rv-d1"><div class="yr">2024</div><div class="ic">🔥</div><h3>Štvrťfinalista Líheň</h3><p data-sk="Prestížna česká live súťaž." data-en="Prestigious Czech live competition.">Prestížna česká live súťaž.</p></div>
+    <div class="ac rv rv-d1"><div class="yr">2023</div><div class="ic">🔥</div><h3>Štvrťfinalista Líheň</h3><p data-sk="Prestížna česká live súťaž." data-en="Prestigious Czech live competition.">Prestížna česká live súťaž.</p></div>
     <div class="ac rv rv-d2"><div class="yr">24–25</div><div class="ic">🎪</div><h3 data-sk="Festivalové turné SK + CZ" data-en="Festival Tour SK + CZ">Festivalové turné SK + CZ</h3><p>Orlická Brána, Vysočina Fest, Silverfest, Malá Paříž, Okolo Třeboně, Orava Alternative, Maringota Fest, Staromestské slávnosti, Rock Lietava</p></div>
   </div>
 </section>
@@ -509,9 +567,11 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div class="st rv" data-sk="Energia na pódiu" data-en="Energy on stage">Energia na pódiu</div>
   <div class="lg">
     <div><div class="vc rv" onclick="playYT('BD-ZnQyRHzA')"><img src="https://img.youtube.com/vi/BD-ZnQyRHzA/maxresdefault.jpg" alt="Staromestské slávnosti"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><div class="vb" data-sk="Celý koncert" data-en="Full Concert">Celý koncert</div><h3>Staromestské slávnosti 2025</h3></div></div><a class="yt-link" href="https://youtu.be/BD-ZnQyRHzA" target="_blank">Otvoriť na YouTube ↗</a></div>
-    <div><div class="vc rv rv-d1" onclick="playYT('xwgEc75P5ls')"><img src="https://img.youtube.com/vi/xwgEc75P5ls/maxresdefault.jpg" alt="Vyhasnutá hviezda"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Vyhasnutá hviezda</h3></div></div><a class="yt-link" href="https://youtu.be/xwgEc75P5ls" target="_blank">Otvoriť na YouTube ↗</a></div>
-    <div><div class="vc rv rv-d2" onclick="playYT('xoK1PAbb-PM')"><img src="img/za_zavretymi_thumb.png" alt="Za zavretými dverami"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Za zavretými dverami</h3></div></div><a class="yt-link" href="https://youtu.be/xoK1PAbb-PM" target="_blank">Otvoriť na YouTube ↗</a></div>
+    <div><div class="vc vc-short rv rv-d1" onclick="playYT('93EwUNGveeg',true)"><img class="sbg" src="https://i.ytimg.com/vi/93EwUNGveeg/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/93EwUNGveeg/hqdefault.jpg'" alt=""><img class="sfg" src="https://i.ytimg.com/vi/93EwUNGveeg/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/93EwUNGveeg/hqdefault.jpg'" alt="Keď hráme, nesedí sa"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><div class="vb">Short</div><h3>Keď hráme, nesedí sa</h3><p data-sk="Naživo, december 2025" data-en="Live, December 2025">Naživo, december 2025</p></div></div><a class="yt-link" href="https://www.youtube.com/shorts/93EwUNGveeg" target="_blank">Otvoriť na YouTube ↗</a></div>
+    <div><div class="vc vc-short rv rv-d2" onclick="playYT('e04CdCERt6w',true)"><img class="sbg" src="https://i.ytimg.com/vi/e04CdCERt6w/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/e04CdCERt6w/hqdefault.jpg'" alt=""><img class="sfg" src="https://i.ytimg.com/vi/e04CdCERt6w/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/e04CdCERt6w/hqdefault.jpg'" alt="Leto uprostred zimy"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><div class="vb">Short</div><h3>Leto uprostred zimy</h3><p data-sk="Naživo, december 2025" data-en="Live, December 2025">Naživo, december 2025</p></div></div><a class="yt-link" href="https://www.youtube.com/shorts/e04CdCERt6w" target="_blank">Otvoriť na YouTube ↗</a></div>
     <div class="expandable" id="live-more">
+      <div><div class="vc rv" onclick="playYT('xwgEc75P5ls')"><img src="https://img.youtube.com/vi/xwgEc75P5ls/maxresdefault.jpg" alt="Vyhasnutá hviezda"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Vyhasnutá hviezda</h3></div></div><a class="yt-link" href="https://youtu.be/xwgEc75P5ls" target="_blank">Otvoriť na YouTube ↗</a></div>
+      <div><div class="vc rv" onclick="playYT('xoK1PAbb-PM')"><img src="img/za_zavretymi_thumb.png" alt="Za zavretými dverami"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Za zavretými dverami</h3></div></div><a class="yt-link" href="https://youtu.be/xoK1PAbb-PM" target="_blank">Otvoriť na YouTube ↗</a></div>
       <div><div class="vc rv" onclick="playYT('rhJaUAkPLIo')"><img src="https://img.youtube.com/vi/rhJaUAkPLIo/maxresdefault.jpg" alt="Na kopci za mestom"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Na kopci za mestom</h3><p>KZP 2025</p></div></div><a class="yt-link" href="https://youtu.be/rhJaUAkPLIo" target="_blank">Otvoriť na YouTube ↗</a></div>
       <div><div class="vc rv rv-d1" onclick="playYT('ZifK0Ncwrj4')"><img src="https://img.youtube.com/vi/ZifK0Ncwrj4/maxresdefault.jpg" alt="Leto"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Leto</h3></div></div><a class="yt-link" href="https://youtu.be/ZifK0Ncwrj4" target="_blank">Otvoriť na YouTube ↗</a></div>
       <div><div class="vc rv rv-d2" onclick="playYT('fVwtrBbVfFs')"><img src="https://img.youtube.com/vi/fVwtrBbVfFs/maxresdefault.jpg" alt="Kruh"><div class="vo"><div class="vp"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div><h3>Kruh</h3></div></div><a class="yt-link" href="https://youtu.be/fVwtrBbVfFs" target="_blank">Otvoriť na YouTube ↗</a></div>
@@ -565,6 +625,10 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
     <div style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:.15em;color:var(--red);margin-bottom:.8rem;opacity:.9" data-sk="Mix a koprodukcia" data-en="Mix &amp; co-production">MIX A KOPRODUKCIA</div>
     <p>Martin Barla</p>
   </div>
+  <div class="sp-wrap rv">
+    <iframe src="https://open.spotify.com/embed/artist/2zazhgD9V4NAa87YnTBgIo?utm_source=generator&amp;theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="The Perfect Igloo na Spotify"></iframe>
+    <div class="sp-cta"><a href="https://open.spotify.com/artist/2zazhgD9V4NAa87YnTBgIo" target="_blank" rel="noopener" class="btn btn-red" data-sk="Sledovať na Spotify" data-en="Follow on Spotify">Sledovať na Spotify</a></div>
+  </div>
   <div class="audio-player">
     <div class="ap-header">
       <div style="flex:1">
@@ -597,19 +661,25 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div class="gc rv" style="max-width:780px;margin:1.5rem auto 2.5rem;text-align:center;font-size:.95rem;line-height:1.7;opacity:.65">
     <div style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:.15em;color:var(--red);margin-bottom:.8rem;opacity:.9" data-sk="Vďaka fotografom" data-en="Thanks to our photographers">VĎAKA FOTOGRAFOM</div>
     <p data-sk="Veľká vďaka všetkým, ktorí nám zachytávajú momenty na pódiu i mimo neho:" data-en="Huge thanks to everyone capturing our moments on and off stage:">Veľká vďaka všetkým, ktorí nám zachytávajú momenty na pódiu i mimo neho:</p>
-    <p style="margin-top:.6rem">Radek Mašek <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · Adrián Vavro <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · <a href="https://www.facebook.com/profile.php?id=100063574472786" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Zuzana Leitmanová</a> <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · <a href="https://www.facebook.com/lukasruferfoto" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Lukáš Rufer</a> <span style="opacity:.55">(Orlická Brána 2025)</span> · <a href="https://www.facebook.com/juraj.bednarik1" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Juraj Bednárik</a> <span style="opacity:.55">(Orava Alternative 2025)</span><span data-sk=" a ďalší." data-en=" and others."> a ďalší.</span></p>
+    <p style="margin-top:.6rem">Radek Mašek <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · Adrián Vavro <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · <a href="https://www.facebook.com/profile.php?id=100063574472786" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Zuzana Leitmanová</a> <span style="opacity:.55" data-sk="(rôzne)" data-en="(various)">(rôzne)</span> · <a href="https://www.facebook.com/lukasruferfoto" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Lukáš Rufer</a> <span style="opacity:.55">(Orlická Brána 2025)</span> · <a href="https://www.facebook.com/juraj.bednarik1" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Juraj Bednárik</a> <span style="opacity:.55">(Orava Alternative 2025)</span> · <a href="https://www.facebook.com/danko.buc" target="_blank" rel="noopener" style="color:var(--red);text-decoration:none;border-bottom:1px solid rgba(232,65,46,.4)">Daniel Buc</a> <span style="opacity:.55">(Festival Skaly 2026)</span><span data-sk=" a ďalší." data-en=" and others."> a ďalší.</span></p>
   </div>
   <div class="gm">
+    <div class="gi" onclick="openLB(this)"><img src="img/skaly26_01.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_21.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/ob_wide.jpg" alt="" loading="lazy"></div>
+    <div class="gi" onclick="openLB(this)"><img src="img/skaly26_02.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_27.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_01.jpg" alt="" loading="lazy"></div>
+    <div class="gi" onclick="openLB(this)"><img src="img/smer26_03.jpg" alt="The Perfect Igloo, Smer klub 77, 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/Staromestske_slavnosti_2.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_19.jpg" alt="" loading="lazy"></div>
+    <div class="gi" onclick="openLB(this)"><img src="img/skaly26_03.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_24.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_06.jpg" alt="" loading="lazy"></div>
+    <div class="gi" onclick="openLB(this)"><img src="img/hoffmann26_01.jpg" alt="The Perfect Igloo, KC Hoffmann 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/ob_singer.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_25.jpg" alt="" loading="lazy"></div>
+    <div class="gi" onclick="openLB(this)"><img src="img/skaly26_04.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_08.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/ob_full.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_22.jpg" alt="" loading="lazy"></div>
@@ -617,12 +687,20 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
     <div class="gi" onclick="openLB(this)"><img src="img/Orlicka_brana.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_16.jpg" alt="" loading="lazy"></div>
     <div class="gi" onclick="openLB(this)"><img src="img/new_29.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/ob_horns.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/new_15.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/gal_07.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/new_28.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/new_17.jpg" alt="" loading="lazy"></div>
-    <div class="gi" onclick="openLB(this)"><img src="img/ob_guitar.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/skaly26_05.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/smer26_04.jpg" alt="The Perfect Igloo, Smer klub 77, 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/smer26_01.jpg" alt="The Perfect Igloo, Smer klub 77, 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/ob_horns.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/skaly26_06.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_15.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/skaly26_07.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/gal_07.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/skaly26_08.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_28.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/skaly26_09.jpg" alt="The Perfect Igloo, Festival Skaly 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_17.jpg" alt="" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/smer26_02.jpg" alt="The Perfect Igloo, Smer klub 77, 2026" loading="lazy"></div>
+    <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/ob_guitar.jpg" alt="" loading="lazy"></div>
     <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_10.jpg" alt="" loading="lazy"></div>
     <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_30.jpg" alt="" loading="lazy"></div>
     <div class="gi gi-hidden" onclick="openLB(this)"><img src="img/new_09.jpg" alt="" loading="lazy"></div>
@@ -681,32 +759,34 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div class="st rv" data-sk="Kde nás nájdete" data-en="Where to find us">Kde nás nájdete</div>
   <div class="shl">
     <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--red);margin-bottom:1.5rem" data-sk="🔥 Najbližšie koncerty" data-en="🔥 Upcoming Shows">🔥 Najbližšie koncerty</h3>
-    <div class="sr"><div class="sd"><div class="dy">29</div><div class="mo">APR 26</div></div><div class="si"><h3 data-sk="Úsmevník — Slovenský rozhlas" data-en="Úsmevník — Slovak Radio">Úsmevník — Slovenský rozhlas</h3><p data-sk="Živé hranie v rádiu, SK" data-en="Live radio broadcast, SK">Živé hranie v rádiu, SK</p></div><span class="stag up" data-sk="Rádio" data-en="Radio">Rádio</span></div>
-    <div class="sr"><div class="sd"><div class="dy">29</div><div class="mo">MÁJ 26</div></div><div class="si"><h3>MetroMusicClub</h3><p>Brno, CZ</p></div><span class="stag up">Upcoming</span></div>
-    <div class="sr"><div class="sd"><div class="dy">30</div><div class="mo">MÁJ 26</div></div><div class="si"><h3>Malá Paříž Teplice</h3><p>Teplice, CZ</p></div><span class="stag up">Upcoming</span></div>
-    <div class="sr"><div class="sd"><div class="dy">31</div><div class="mo">MÁJ 26</div></div><div class="si"><h3>Malá Paříž Děčín</h3><p>Děčín, CZ</p></div><span class="stag up">Upcoming</span></div>
-    <div class="sr"><div class="sd"><div class="dy">27</div><div class="mo">JÚN 26</div></div><div class="si"><h3>Smer Klub 77</h3><p data-sk="Žilina, SK · Verejná skúška" data-en="Žilina, SK · Open Rehearsal">Žilina, SK · Verejná skúška</p></div><span class="stag up" data-sk="Verejná skúška" data-en="Open Rehearsal">Verejná skúška</span></div>
-    <div class="sr"><div class="sd"><div class="dy">3</div><div class="mo">JÚL 26</div></div><div class="si"><h3 data-sk="Kúpele Nový Smokovec" data-en="Nový Smokovec Spa">Kúpele Nový Smokovec</h3><p data-sk="Vysoké Tatry, SK · 18:00" data-en="High Tatras, SK · 18:00">Vysoké Tatry, SK · 18:00</p></div><span class="stag up">Upcoming</span></div>
-    <div class="sr"><div class="sd"><div class="dy">21</div><div class="mo">AUG 26</div></div><div class="si"><h3>Festival Skaly</h3><p>Žilina, SK</p></div><span class="stag up">Upcoming</span></div>
+    <div class="sr"><div class="sd"><div class="dy">16</div><div class="mo">JAN 27</div></div><div class="si"><h3><a id="gigLink" href="https://www.facebook.com/events/980437558120603/" target="_blank" rel="noopener" style="border-bottom:1px solid rgba(232,65,46,.4)">Zimné Igloo &amp; Knut vol. 5</a></h3><p data-sk="Smer klub 77, Žilina, SK · 19:00 · s Knut Knotgursen a Few Flowers (CZ), vstupné dobrovoľné" data-en="Smer klub 77, Žilina, SK · 7 pm · with Knut Knotgursen and Few Flowers (CZ), pay what you want">Smer klub 77, Žilina, SK · 19:00 · s Knut Knotgursen a Few Flowers (CZ), vstupné dobrovoľné</p></div><span class="stag up" data-sk="Benefičný koncert" data-en="Charity concert">Benefičný koncert</span></div>
+    <p class="shl-note" data-sk="Leto 2027 skladáme. Usporiadatelia: &lt;a href=&quot;/booking&quot;&gt;Booking 2027&lt;/a&gt;" data-en="Summer 2027 is being planned. Promoters: &lt;a href=&quot;/booking&quot;&gt;Booking 2027&lt;/a&gt;">Leto 2027 skladáme. Usporiadatelia: <a href="/booking">Booking 2027</a></p>
 
     <div class="pt" onclick="document.getElementById('pw').classList.toggle('v');this.textContent=document.getElementById('pw').classList.contains('v')?'▲ Skryť históriu':'▼ Zobraziť históriu koncertov'" data-sk="▼ Zobraziť históriu koncertov" data-en="▼ Show concert history">▼ Zobraziť históriu koncertov</div>
     <div class="pw" id="pw">
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;opacity:.5;margin:1.5rem 0 1rem">2026</h3>
-      <div class="sr"><div class="sd"><div class="dy">24</div><div class="mo">JAN</div></div><div class="si"><h3>Smer Klub 77</h3><p>Žilina, SK</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">3</div><div class="mo">OKT</div></div><div class="si"><h3>KC Hoffmann</h3><p data-sk="Žilina, SK · s kapelou Moruša" data-en="Žilina, SK · with Moruša">Žilina, SK · s kapelou Moruša</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">21</div><div class="mo">AUG</div></div><div class="si"><h3>Festival Skaly</h3><p data-sk="Žilina, SK · hlavné pódium" data-en="Žilina, SK · main stage">Žilina, SK · hlavné pódium</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">3</div><div class="mo">JÚL</div></div><div class="si"><h3 data-sk="Kúpele Nový Smokovec" data-en="Nový Smokovec Spa">Kúpele Nový Smokovec</h3><p data-sk="Vysoké Tatry, SK · koncert pre víťaza súťaže 2025" data-en="High Tatras, SK · winners' concert for the 2025 competition">Vysoké Tatry, SK · koncert pre víťaza súťaže 2025</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">27</div><div class="mo">JÚN</div></div><div class="si"><h3>Smer Klub 77</h3><p data-sk="Žilina, SK · Verejná skúška s kapelami Juliána a Rehab" data-en="Žilina, SK · Open rehearsal with Juliána and Rehab">Žilina, SK · Verejná skúška s kapelami Juliána a Rehab</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">31</div><div class="mo">MÁJ</div></div><div class="si"><h3>Malá Paříž Děčín</h3><p>Děčín, CZ</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">30</div><div class="mo">MÁJ</div></div><div class="si"><h3>Malá Paříž Teplice</h3><p>Teplice, CZ</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">29</div><div class="mo">APR</div></div><div class="si"><h3>Úsmevník</h3><p data-sk="Slovenský rozhlas, naživo" data-en="Slovak Radio, live">Slovenský rozhlas, naživo</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">24</div><div class="mo">JAN</div></div><div class="si"><h3>Smer Klub 77</h3><p data-sk="Žilina, SK · s Knut Knotgursen" data-en="Žilina, SK · with Knut Knotgursen">Žilina, SK · s Knut Knotgursen</p></div><span class="stag pa">✓</span></div>
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;opacity:.5;margin:1.5rem 0 1rem">2025</h3>
       <div class="sr"><div class="sd"><div class="dy">12</div><div class="mo">DEC</div></div><div class="si"><h3>Bratislava</h3><p>SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">5</div><div class="mo">DEC</div></div><div class="si"><h3>Košice</h3><p>SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">30</div><div class="mo">AUG</div></div><div class="si"><h3>Čerovské Tu – Tu a tam gazdovstvo</h3><p>SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">22</div><div class="mo">AUG</div></div><div class="si"><h3>Silverfest</h3><p>Boskovice, CZ</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">9</div><div class="mo">AUG</div></div><div class="si"><h3>Rock Lietava</h3><p>SK</p></div><span class="stag pa">✓</span></div>
-      <div class="sr"><div class="sd"><div class="dy">6</div><div class="mo">AUG</div></div><div class="si"><h3>Starý Smokovec</h3><p>SK</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">6</div><div class="mo">AUG</div></div><div class="si"><h3>Starý Smokovec</h3><p data-sk="SK · Hľadáme nové talenty, víťazstvo" data-en="SK · Hľadáme nové talenty, winners">SK · Hľadáme nové talenty, víťazstvo</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">2</div><div class="mo">AUG</div></div><div class="si"><h3>Orava Fest</h3><p>SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">6</div><div class="mo">JÚL</div></div><div class="si"><h3>Malá Paříž Teplice + Malá Paříž Děčín</h3><p>CZ</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">5</div><div class="mo">JÚL</div></div><div class="si"><h3>Orlická Brána</h3><p>Žamberk, CZ</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">4</div><div class="mo">JÚL</div></div><div class="si"><h3>Vysočina Fest + Okolo Třeboně</h3><p>Jihlava / Třeboň, CZ</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">13</div><div class="mo">JÚN</div></div><div class="si"><h3>ART Atelier CAFE</h3><p>SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">22</div><div class="mo">MÁJ</div></div><div class="si"><h3>Staromestské slávnosti</h3><p>Žilina, SK</p></div><span class="stag pa">✓</span></div>
-      <div class="sr"><div class="sd"><div class="dy">15</div><div class="mo">APR</div></div><div class="si"><h3>Finále Šance SAI</h3><p>Praha, CZ — Top 10 z 285</p></div><span class="stag pa">✓</span></div>
+      <div class="sr"><div class="sd"><div class="dy">15</div><div class="mo">APR</div></div><div class="si"><h3>Finále Šance SAI</h3><p>Praha, CZ · top 10</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">15</div><div class="mo">FEB</div></div><div class="si"><h3>KC Hoffmann</h3><p>Žilina, SK</p></div><span class="stag pa">✓</span></div>
       <div class="sr"><div class="sd"><div class="dy">25</div><div class="mo">JAN</div></div><div class="si"><h3>Smer Klub 77</h3><p>Žilina, SK</p></div><span class="stag pa">✓</span></div>
     </div>
@@ -743,25 +823,9 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
   <div style="position:relative;z-index:1">
   <div class="sl rv" data-sk="Pre promotérov" data-en="For Promoters">PRE PROMOTÉROV</div>
   <div class="st rv" data-sk="Booking &amp; spolupráca" data-en="Booking &amp; Collaboration">Booking &amp; spolupráca</div>
-  <div class="pg">
-    <div class="pfl rv">
-      <div class="pfi"><div class="pi">🎵</div><div><h4 data-sk="Overená kvalita" data-en="Proven Quality">Overená kvalita</h4><p data-sk="Víťaz EMVA, finalista Šance SAI (top 10 z 285), víťaz Hľadáme nové talenty s porotou vrátane Petra Lipu." data-en="EMVA winner, Šance SAI finalist (top 10 of 285), New Talents winner judged by Peter Lipa.">Víťaz EMVA, finalista Šance SAI (top 10 z 285), víťaz Hľadáme nové talenty s porotou vrátane Petra Lipu.</p></div></div>
-      <div class="pfi"><div class="pi">🔥</div><div><h4 data-sk="Vysoká energia" data-en="High Energy">Vysoká energia</h4><p data-sk="Gradujúce koncerty od rockového grooveu cez tichšie pasáže až po tanečný funky záver. S dychovou sekciou — 8 hudobníkov na pódiu." data-en="Concerts that build from rock groove through quieter passages to a danceable funky close. With horns — 8 musicians on stage.">Gradujúce koncerty od rockového grooveu cez tichšie pasáže až po tanečný funky záver. S dychovou sekciou — 8 hudobníkov na pódiu.</p></div></div>
-      <div class="pfi"><div class="pi">📋</div><div><h4 data-sk="Profesionálny prístup" data-en="Professional">Profesionálny prístup</h4><p data-sk="Kompletný rider, stageplan, EPK a všetky materiály k dispozícii. Skúsení muzikanti, spoľahlivý tím." data-en="Complete rider, stage plan, EPK and all materials available. Experienced musicians, reliable team.">Kompletný rider, stageplan, EPK a všetky materiály k dispozícii. Skúsení muzikanti, spoľahlivý tím.</p></div></div>
-      <div class="pfi"><div class="pi">🎪</div><div><h4 data-sk="Festivalová skúsenosť" data-en="Festival Experience">Festivalová skúsenosť</h4><p data-sk="Overení na festivaloch v ČR aj na Slovensku: Orlická Brána, Vysočina Fest, Staromestské slávnosti a mnohé ďalšie." data-en="Proven at festivals in CZ & SK: Orlická Brána, Vysočina Fest, Staromestské slávnosti and many more.">Overení na festivaloch v ČR aj na Slovensku: Orlická Brána, Vysočina Fest, Staromestské slávnosti a mnohé ďalšie.</p></div></div>
-    </div>
-    <div class="pcta rv rv-d2">
-      <h3 data-sk="Chcete nás na vašom evente?" data-en="Want us at your event?">Chcete nás na vašom evente?</h3>
-      <p data-sk="Hráme na festivaloch, v kluboch, na mestských slávnostiach aj privátnych akciách. Napíšte nám a dohodneme sa." data-en="We play festivals, clubs, city celebrations, and private events. Get in touch and let's make it happen.">Hráme na festivaloch, v kluboch, na mestských slávnostiach aj privátnych akciách. Napíšte nám a dohodneme sa.</p>
-      <div class="cl"><span class="ci">✉</span><a href="mailto:the.perfect.igloo@gmail.com" onclick="return openMail('the.perfect.igloo@gmail.com')"><!--email_off-->the.perfect.igloo@gmail.com<!--/email_off--></a></div>
-      <div class="cl"><span class="ci">📞</span><a href="tel:+421905477081">+421 905 477 081</a></div>
-      <div class="cl"><span class="ci">📞</span><a href="tel:+421903455250">+421 903 455 250</a></div>
-      <div style="margin-top:1.8rem;display:flex;gap:1rem;flex-wrap:wrap">
-        <a href="https://drive.google.com/drive/u/1/folders/1udiEVM32NjYNGwwd0cidkbJ79CZSdgz2" target="_blank" class="btn btn-red" data-sk="📁 Materiály na Google Drive" data-en="📁 Materials on Google Drive">📁 Materiály na Google Drive</a>
-      </div>
-      <p style="margin-top:.8rem;font-size:.8rem;opacity:.4" data-sk="Bio, EPK, logo, playlisty, rider, stageplan, ponuka vystúpení, promo fotky" data-en="Bio, EPK, logo, playlists, rider, stage plan, concert offer, promo photos">Bio, EPK, logo, playlisty, rider, stageplan, ponuka vystúpení, promo fotky</p>
-    </div>
-  </div>
+  <p class="sx rv" data-sk="Funk-rock s dychmi zo Žiliny. Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré roztancujú publikum." data-en="Funk rock with a horn section from Žilina, Slovakia. Eight musicians on stage and original songs in Slovak that get the crowd dancing.">Funk-rock s dychmi zo Žiliny. Osem ľudí na pódiu, vlastné pesničky po slovensky, ktoré roztancujú publikum.</p>
+  <p class="sx rv" style="margin-top:.8rem;font-weight:500;opacity:1" data-sk="Leto 2027: voľné všetky víkendy." data-en="Summer 2027: all weekends available.">Leto 2027: voľné všetky víkendy.</p>
+  <div class="rv" style="margin-top:2rem"><a href="/booking" class="btn btn-red">Booking 2027</a></div>
   </div>
 </section>
 
@@ -847,8 +911,8 @@ footer{padding:3.5rem 5vw 1.5rem;border-top:1px solid rgba(255,255,255,.05);disp
 <!-- FOOTER -->
 <footer>
   
-  <div class="fk"><!--email_off--><a href="mailto:the.perfect.igloo@gmail.com" onclick="return openMail('the.perfect.igloo@gmail.com')">Kontakt</a><!--/email_off--><a href="https://drive.google.com/drive/u/1/folders/1udiEVM32NjYNGwwd0cidkbJ79CZSdgz2" target="_blank">Materiály</a><a href="#promoters">Booking</a></div>
-  <div class="fc">© 2025 The Perfect Igloo · <span data-sk="Stránka používa Vercel Analytics na anonymné meranie návštevnosti — bez cookies, bez osobných údajov." data-en="This site uses Vercel Analytics for anonymous traffic measurement — no cookies, no personal data.">Stránka používa Vercel Analytics na anonymné meranie návštevnosti — bez cookies, bez osobných údajov.</span></div>
+  <div class="fk"><!--email_off--><a href="mailto:the.perfect.igloo@gmail.com" onclick="return openMail('the.perfect.igloo@gmail.com')">Kontakt</a><!--/email_off--><a href="/booking#materialy" data-sk="Materiály" data-en="Materials">Materiály</a><a href="/booking">Booking</a></div>
+  <div class="fc">© <span class="yr">2026</span> The Perfect Igloo · <span data-sk="Stránka používa Vercel Analytics na anonymné meranie návštevnosti — bez cookies, bez osobných údajov." data-en="This site uses Vercel Analytics for anonymous traffic measurement — no cookies, no personal data.">Stránka používa Vercel Analytics na anonymné meranie návštevnosti — bez cookies, bez osobných údajov.</span></div>
 </footer>
 
 <script>
@@ -912,7 +976,8 @@ document.addEventListener('keydown',e=>{
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}));
 
 // YouTube video player - opens in lightbox modal (mirrors photo lightbox UX)
-function playYT(id){
+function playYT(id,vertical){
+  document.getElementById('vlightbox').classList.toggle('vert',!!vertical);
   document.getElementById('vlb-frame').src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';
   document.getElementById('vlightbox').classList.add('open');
   document.body.style.overflow='hidden';
@@ -968,6 +1033,24 @@ audio.addEventListener('ended',apNext);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('.audio-player').classList.contains('expanded'))apCollapse();});
 function fmt(s){s=Math.floor(s);return Math.floor(s/60)+':'+(s%60<10?'0':'')+s%60}
 apInit();
+
+// Rok v pätičke
+document.querySelectorAll('.yr').forEach(el=>el.textContent=new Date().getFullYear());
+
+// Pás Aktuálne: singel Jednou rukou hore (18. 12. 2026), remix (22. 12. 2026)
+// SPOTIFY_SINGLE: po vydaní doplniť odkaz priamo na skladbu, dovtedy vedie na profil umelca
+const SPOTIFY_SINGLE='';
+(function(){
+  const now=new Date(), rel=new Date(2026,11,18), remix=new Date(2026,11,22);
+  const set=(el,sk,en)=>{el.setAttribute('data-sk',sk);el.setAttribute('data-en',en);el.innerHTML=lang==='en'?en:sk;};
+  if(now>=rel){
+    set(document.getElementById('relMain'),'Vyšlo 18. 12. 2026','Out now');
+    const b=document.getElementById('relBtn'); b.style.display='inline-flex'; if(SPOTIFY_SINGLE)b.href=SPOTIFY_SINGLE;
+  }
+  if(now>=remix){
+    set(document.getElementById('relRemix'),'Vonku je aj Jednou rukou hore (Philip Klyde Remix).','Jednou rukou hore (Philip Klyde Remix) is out too.');
+  }
+})();
 </script>
 <!-- Vercel Web Analytics (privacy-preserving, cookieless) -->
 <script defer src="/_vercel/insights/script.js"></script>
